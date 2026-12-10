@@ -1,0 +1,162 @@
+[
+  {
+    "product_id": "PROD-101",
+    "product_name": "SoundWave Wireless Earbuds",
+    "category": "Audio",
+    "price": 1999.0,
+    "description": "True wireless in-ear earbuds with passive noise isolation, Bluetooth 5.3 connectivity, and compact USB-C charging case.",
+    "availability": "in_stock",
+    "warranty": "1 year manufacturer warranty",
+    "returnable": true,
+    "specifications": {
+      "battery_life": "28 hours total playback",
+      "connectivity": "Bluetooth 5.3",
+      "water_resistance": "IPX4",
+      "charging_port": "USB-C"
+    }
+  },
+  {
+    "product_id": "PROD-102",
+    "product_name": "VoltCore 20000mAh Power Bank",
+    "category": "Mobile Accessories",
+    "price": 2000.0,
+    "description": "High-capacity 20000mAh lithium-polymer portable charger with 22.5W fast charging and dual output ports.",
+    "availability": "in_stock",
+    "warranty": "6 months manufacturer warranty",
+    "returnable": true,
+    "specifications": {
+      "capacity": "20000mAh",
+      "max_output": "22.5W",
+      "ports": "1x USB-C, 2x USB-A",
+      "weight": "420g"
+    }
+  },
+  {
+    "product_id": "PROD-103",
+    "product_name": "AeroBrew Electric Kettle & Infuser Set",
+    "category": "Kitchen Appliances",
+    "price": 2001.0,
+    "description": "1.5L stainless steel electric kettle paired with a removable mesh tea infuser and auto shut-off safety sensor.",
+    "availability": "in_stock",
+    "warranty": "1 year replacement warranty",
+    "returnable": true,
+    "specifications": {
+      "capacity": "1.5 Litres",
+      "power": "1500W",
+      "material": "304 Stainless Steel",
+      "auto_shutoff": true
+    }
+  },
+  {
+    "product_id": "PROD-104",
+    "product_name": "PulseFit Smartwatch S3",
+    "category": "Wearables",
+    "price": 3499.0,
+    "description": "AMOLED display fitness smartwatch with heart-rate tracking, SpO2 monitoring, and 10-day battery life.",
+    "availability": "in_stock",
+    "warranty": "1 year manufacturer warranty",
+    "returnable": true,
+    "specifications": {
+      "display": "1.43-inch AMOLED",
+      "battery_life": "Up to 10 days",
+      "water_resistance": "5ATM",
+      "compatibility": "Android and iOS"
+    }
+  },
+  {
+    "product_id": "PROD-105",
+    "product_name": "ErgoType Mechanical Keyboard",
+    "category": "Computer Peripherals",
+    "price": 4299.0,
+    "description": "Compact 75% wired mechanical keyboard with tactile brown switches, white backlighting, and detachable USB-C cable.",
+    "availability": "low_stock",
+    "warranty": "1 year manufacturer warranty",
+    "returnable": true,
+    "specifications": {
+      "layout": "75% (84 keys)",
+      "switch_type": "Tactile Brown",
+      "connectivity": "Wired USB-C",
+      "keycaps": "Double-shot PBT"
+    }
+  },
+  {
+    "product_id": "PROD-106",
+    "product_name": "LumaDesk LED Study Lamp",
+    "category": "Home & Lighting",
+    "price": 1250.0,
+    "description": "Adjustable eye-care desk lamp with three color temperature modes, touch dimmer, and foldable aluminum arm.",
+    "availability": "in_stock",
+    "warranty": "6 months manufacturer warranty",
+    "returnable": true,
+    "specifications": {
+      "brightness_levels": "5 dimming levels",
+      "color_temperatures": "3000K / 4500K / 6000K",
+      "power_source": "USB-powered 8W LED",
+      "material": "Anodized Aluminum"
+    }
+  },
+  {
+    "product_id": "PROD-107",
+    "product_name": "TrailPack 30L Laptop Backpack",
+    "category": "Bags & Travel",
+    "price": 1650.0,
+    "description": "Water-resistant everyday backpack with a padded 16-inch laptop compartment and ergonomic mesh shoulder straps.",
+    "availability": "in_stock",
+    "warranty": "1 year stitching and zipper warranty",
+    "returnable": true,
+    "specifications": {
+      "capacity": "30 Litres",
+      "laptop_compartment": "Up to 16 inches",
+      "material": "Water-resistant Polyester",
+      "compartments": "3 main zippered compartments"
+    }
+  },
+  {
+    "product_id": "PROD-108",
+    "product_name": "PureMist Facial Care Kit",
+    "category": "Personal Care",
+    "price": 899.0,
+    "description": "Three-step daily skincare pack containing a gentle cleanser, hydrating toner, and lightweight moisturizer.",
+    "availability": "in_stock",
+    "warranty": "No warranty (consumable personal care product)",
+    "returnable": false,
+    "specifications": {
+      "contents": "Cleanser 100ml, Toner 100ml, Moisturizer 50ml",
+      "skin_type": "All skin types",
+      "shelf_life": "24 months",
+      "hygiene_sealed": true
+    }
+  },
+  {
+    "product_id": "PROD-109",
+    "product_name": "NordicBlend Insulated Steel Bottle 1L",
+    "category": "Home & Kitchen",
+    "price": 799.0,
+    "description": "Double-wall vacuum-insulated bottle that keeps beverages cold for 24 hours or hot for 12 hours.",
+    "availability": "out_of_stock",
+    "warranty": "6 months leakage warranty",
+    "returnable": true,
+    "specifications": {
+      "capacity": "1000ml",
+      "material": "BPA-free Stainless Steel",
+      "hot_retention": "12 hours",
+      "cold_retention": "24 hours"
+    }
+  },
+  {
+    "product_id": "PROD-110",
+    "product_name": "ClearView 24-Inch Full HD Monitor",
+    "category": "Electronics",
+    "price": 11999.0,
+    "description": "24-inch IPS monitor with 1920x1080 resolution, 75Hz refresh rate, anti-glare panel, and HDMI/VGA inputs.",
+    "availability": "in_stock",
+    "warranty": "3 years on-site manufacturer warranty",
+    "returnable": true,
+    "specifications": {
+      "screen_size": "24 inches",
+      "resolution": "1920x1080 Full HD",
+      "panel_type": "IPS",
+      "refresh_rate": "75Hz"
+    }
+  }
+]

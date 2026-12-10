@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "company": "ShopKart",
+    "version": "1.0",
+    "note": "The INR 2,000 human approval threshold is a mandatory rule from original Case Study 33. All other policy details below (such as return windows and category exceptions) are fictional demonstration policies introduced for this academic prototype."
+  },
+  "mandatory_thresholds": {
+    "auto_refund_max_inr": 2000.0,
+    "source": "original_case_study"
+  },
+  "sections": [
+    {
+      "policy_id": "POL-01",
+      "topic": "general_eligibility",
+      "title": "General Refund Eligibility",
+      "source": "prototype_assumption",
+      "summary": "Only paid orders with a valid ShopKart order ID are eligible for a refund review. Unpaid orders or orders whose payment was never captured cannot be refunded."
+    },
+    {
+      "policy_id": "POL-02",
+      "topic": "return_window",
+      "title": "Standard Return Window",
+      "source": "prototype_assumption",
+      "summary": "Delivered returnable items may be requested for refund within 7 calendar days of the recorded delivery date, provided the item is in unused condition with original packaging.",
+      "return_window_days": 7
+    },
+    {
+      "policy_id": "POL-03",
+      "topic": "cancelled_orders",
+      "title": "Cancelled Orders",
+      "source": "prototype_assumption",
+      "summary": "Prepaid orders cancelled before delivery are eligible for a full refund if no refund has already been processed. Cancelled orders that were never paid require no refund."
+    },
+    {
+      "policy_id": "POL-04",
+      "topic": "damaged_products",
+      "title": "Damaged or Defective Products",
+      "source": "prototype_assumption",
+      "summary": "Items reported as damaged on arrival or defective within 7 days of delivery qualify for a refund or replacement after verification. High-value or disputed damage claims may be escalated to human support."
+    },
+    {
+      "policy_id": "POL-05",
+      "topic": "non_returnable_products",
+      "title": "Non-Returnable Products",
+      "source": "prototype_assumption",
+      "summary": "Hygiene-sealed personal care items (such as the Personal Care category) are non-returnable and non-refundable once delivered, except when the wrong or damaged item was shipped."
+    },
+    {
+      "policy_id": "POL-06",
+      "topic": "previously_refunded_orders",
+      "title": "Previously Refunded Orders",
+      "source": "prototype_assumption",
+      "summary": "Orders whose refund_status is already 'processed' or payment_status is already 'refunded' cannot be refunded a second time to prevent duplicate payouts."
+    },
+    {
+      "policy_id": "POL-07",
+      "topic": "human_approval_requirements",
+      "title": "Human Approval Requirements for Refunds",
+      "source": "original_case_study",
+      "summary": "Eligible refunds up to and including INR 2,000 may be processed automatically. Any eligible refund strictly above INR 2,000 requires explicit human approval before execution.",
+      "threshold_inr": 2000.0
+    }
+  ]
+}

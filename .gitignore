@@ -1,0 +1,25 @@
+# Virtual environment and local secrets
+.venv/
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing caches
+.pytest_cache/
+
+# Local SQLite database and checkpoint files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Operating system temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*~
